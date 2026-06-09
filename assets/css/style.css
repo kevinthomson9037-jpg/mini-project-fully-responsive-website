@@ -1,0 +1,48 @@
+/* Simple responsive site styles (mobile-first) */
+:root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#3b82f6;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Arial, sans-serif;color:#111}
+.container{padding:18px}
+.site-header{background:var(--card);border-bottom:1px solid #e6eef9;position:sticky;top:0;z-index:20}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;text-decoration:none;color:var(--accent)}
+.nav-toggle{background:none;border:0;font-size:20px;display:inline-block}
+.site-nav{display:none;gap:12px}
+.site-nav a{display:block;padding:10px 0;text-decoration:none;color:#0f172a}
+/* Hero */
+.hero{padding:36px 18px;background:linear-gradient(180deg,#ffffff,#f7fbff);border-radius:8px;margin:18px}
+.hero h1{margin:0 0 8px}
+.btn{display:inline-block;background:var(--accent);color:white;padding:8px 14px;border-radius:8px;text-decoration:none}
+/* Features */
+.features{display:flex;flex-direction:column;gap:12px;padding:18px}
+.card{background:var(--card);padding:14px;border-radius:var(--radius);border:1px solid #e6eef9}
+/* Two column layout used on About page */
+.two-col{display:flex;flex-direction:column;gap:12px}
+/* Form */
+.contact-form{display:flex;flex-direction:column;gap:10px;max-width:700px}
+.contact-form label{font-weight:600}
+.contact-form input, .contact-form textarea{padding:10px;border:1px solid #d1d5db;border-radius:8px}
+.form-actions{margin-top:6px}
+/* Footer */
+.site-footer{padding:18px;text-align:center;color:var(--muted)}
+
+/* Tablet */
+@media (min-width:600px){
+  .site-nav{display:flex;align-items:center}
+  .nav-toggle{display:none}
+  .features{flex-direction:row}
+  .hero{margin:24px}
+  .two-col{flex-direction:row}
+}
+/* Desktop */
+@media (min-width:900px){
+  .container{max-width:1100px;margin:0 auto}
+  .features{gap:18px}
+  .card{padding:20px}
+}
